@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Official Telegram Community | Avi Trader</title>
+    <style>
+        /* Base Reset and Font */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        /* Deep, trustworthy background gradient */
+        body {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Premium Glass/Solid Card effect */
+        .container {
+            background: #152238;
+            max-width: 450px;
+            width: 100%;
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            border: 1px solid #2a3f5f;
+        }
+
+        /* Logo Styling */
+        .logo {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 4px solid #10b981; /* Profit Green Border */
+            object-fit: cover;
+            margin-bottom: 20px;
+            box-shadow: 0 0 20px rgba(16, 185, 129, 0.2);
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #f8fafc;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            font-size: 15px;
+            margin-bottom: 25px;
+        }
+
+        /* Benefits List */
+        .benefits {
+            list-style: none;
+            text-align: left;
+            margin-bottom: 30px;
+            background: rgba(15, 23, 42, 0.5);
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .benefits li {
+            padding: 12px 0;
+            border-bottom: 1px solid #2a3f5f;
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .benefits li:last-child {
+            border-bottom: none;
+        }
+
+        /* Countdown Timer */
+        .timer-title {
+            font-size: 14px;
+            color: #ef4444; /* Alert red */
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .time-box {
+            background: #0f172a;
+            padding: 10px 15px;
+            border-radius: 8px;
+            min-width: 65px;
+            border: 1px solid #2a3f5f;
+        }
+
+        .time-box span {
+            display: block;
+            font-size: 24px;
+            font-weight: bold;
+            color: #10b981; /* Profit Green */
+        }
+
+        .time-box small {
+            font-size: 11px;
+            color: #94a3b8;
+            text-transform: uppercase;
+        }
+
+        /* Official Telegram Button */
+        .telegram-btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            width: 100%;
+            padding: 18px;
+            background: #0088cc;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 136, 204, 0.4);
+        }
+
+        .telegram-btn:hover {
+            background: #0099e6;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 136, 204, 0.6);
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 25px;
+            font-size: 12px;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="./logo.jpg" alt="Trader Logo" class="logo">
+        
+        <h1>Avi Trader</h1>
+        <p class="subtitle">Official Verified Channel 📊</p>
+
+        <ul class="benefits">
+            <li>✅ Daily high-probability signals</li>
+            <li>🚀 Live market analysis & updates</li>
+            <li>📖 Institutional risk-management</li>
+            <li>✨ 1-on-1 Q&A support for members</li>
+        </ul>
+
+        <div class="timer-title">Free Access Closes In:</div>
+        <div class="countdown">
+            <div class="time-box"><span id="hours">00</span><small>Hours</small></div>
+            <div class="time-box"><span id="minutes">15</span><small>Minutes</small></div>
+            <div class="time-box"><span id="seconds">00</span><small>Seconds</small></div>
+        </div>
+
+        <a href="https://t.me/avi_traderr" class="telegram-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M21.168 3.55163C21.168 3.55163 22.848 2.87963 22.68 4.39163C22.624 5.06363 21.84 9.93563 21.392 14.8636L19.936 21.6396C19.936 21.6396 19.824 22.5916 19.04 22.8156C18.256 23.0396 17.024 22.2556 16.744 22.0316C16.52 21.8636 12.656 19.4556 11.2 18.2236C10.752 17.8316 10.248 17.0476 11.256 16.1516L16.8 10.8316C17.416 10.2156 18.032 8.36763 15.008 10.4396L8.176 15.0476C8.176 15.0476 7.392 15.5516 5.936 15.1596L2.8 14.1516C2.8 14.1516 1.68 13.4796 3.64 12.6956C8.848 10.3436 14.616 8.04763 21.168 3.55163Z" fill="white"/>
+            </svg>
+            Join Free On Telegram
+        </a>
+
+        <div class="footer">
+            By joining, you agree to our Terms of Service.<br>
+            Protected by reCAPTCHA.
+        </div>
+    </div>
+
+    <script>
+        // Set countdown to 15 minutes from when the page loads
+        let timeInSecs = 15 * 60; 
+
+        function updateTimer() {
+            const hours = Math.floor(timeInSecs / 3600);
+            const minutes = Math.floor((timeInSecs % 3600) / 60);
+            const seconds = timeInSecs % 60;
+
+            document.getElementById('hours').innerText = String(hours).padStart(2, '0');
+            document.getElementById('minutes').innerText = String(minutes).padStart(2, '0');
+            document.getElementById('seconds').innerText = String(seconds).padStart(2, '0');
+
+            if (timeInSecs > 0) {
+                timeInSecs--;
+            }
+        }
+
+        // Update every second
+        setInterval(updateTimer, 1000);
+        updateTimer(); // Initial call
+    </script>
+</body>
+</html>
